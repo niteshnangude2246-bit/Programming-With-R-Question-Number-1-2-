@@ -1,0 +1,28 @@
+# Create dataset
+df <- data.frame(
+  Gender = c("Male", "Female", "Male", "Female"),
+  Purchase = c("Yes", "No", "Yes", "Yes"),
+  Amount = c(500, 700, 300, 900)
+)
+
+# Show dataset
+print(df)
+
+# 1. Mean (Average) of Amount
+mean(df$Amount)
+
+# 2. Median (Middle Value) of Amount
+median(df$Amount)
+
+# 3. Frequency table of Gender
+table(df$Gender)
+
+# 4. Cross table of Gender and Purchase
+table(df$Gender, df$Purchase)
+
+# 5. Total purchase amount by Gender
+aggregate(Amount ~ Gender, df, sum)
+
+# 6. Count number of "Yes" purchases
+sum(df$Purchase == "Yes")
+
